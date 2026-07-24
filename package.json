@@ -1,0 +1,18 @@
+{
+  "name": "blah",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "axios": "^1.18.1",
+    "dotenv": "^17.4.2",
+    "env": "^0.0.2",
+    "node": "^26.5.0"
+  }
+}
